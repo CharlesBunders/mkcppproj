@@ -1,0 +1,24 @@
+# General binary files
+*.bin binary
+*.pod binary
+*.exe binary
+*.zip binary
+*.png binary
+*.jpg binary
+*.odt binary
+
+# Fonts
+*.ttf binary
+
+# Audio
+*.ogg binary
+*.mp3 binary
+*.wav binary
+
+# Image files
+*.png binary
+*.jpg binary
+
+# Disable merging for a specific file
+# example.odt binary
+
