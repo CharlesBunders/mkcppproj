@@ -96,6 +96,7 @@ make_path(
     File::Spec->catdir($proj_root, "dependencies"),
     File::Spec->catdir($proj_root, "tests"),
     File::Spec->catdir($proj_root, "cmake"),
+    File::Spec->catdir($proj_root, "build"),
 );
 
 # ----------------------------
@@ -112,6 +113,7 @@ my @required = (
     "tests/tests.cpp",
     "README.md",
     ".gitignore",
+    ".gitattributes",
 );
 
 for my $k (@required) {
@@ -247,6 +249,7 @@ Example:
       --dep https://github.com/nlohmann/json --tag v3.11.3 \
       --link fmt::fmt \
       --test-link fmt::fmt
+
 USAGE
 }
 
@@ -617,18 +620,14 @@ _ReSharper*/
 #*.user
 
 # Build results
-
 [Dd]ebug/
 [Rr]elease/
 x64/
 build/
 [Bb]in/
-
-
 *.ipch
 ipch/*
 /ipch
-
 
 # Visual Studio profiler
 *.psess
@@ -751,13 +750,10 @@ $RECYCLE.BIN/
 # TFS 2012 Local Workspace
 $tf/
 
-
 *.DotSettings.user
 
 # JustCode is a .NET coding add-in
 .JustCode
-
-
 
 # AxoCover is a Code Coverage Tool
 .axoCover/*
@@ -776,9 +772,6 @@ AutoTest.Net/
 
 # Web workbench (sass)
 .sass-cache/
-
-
-
 
 *.azurePubxml
 # Note: Comment the next line if you want to checkin your web deploy settings,
@@ -832,7 +825,6 @@ orleans.codegen.cs
 # Since there are multiple workflows, uncomment next line to ignore bower_components
 # (https://github.com/github/gitignore/pull/1529#issuecomment-104372622)
 #bower_components/
-
 
 # Backup & report files from converting an old project file
 # to a newer Visual Studio version. Backup files are not needed,
@@ -923,7 +915,6 @@ ASALocalRun/
 
 # MFractors (Xamarin productivity tool) working folder 
 .mfractor/
-
 
 @@@ .gitattributes
 # General binary files
